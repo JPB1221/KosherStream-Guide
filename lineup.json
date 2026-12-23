@@ -1,0 +1,26 @@
+[
+  {
+    "id": "feed-haifa",
+    "title": "Haifa, Day and Night",
+    "tag": "ISRAEL FROM ABOVE",
+    "blurb": "See Haifa's port lights from orbit in this silent film. NASA, Earth at Night book.",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a030000/a031100/a031120/haifa_swipe_1080p30_2.mp4",
+    "art": "lake",
+    "kind": "vod",
+    "format": "mp4",
+    "quiet": false,
+    "permission": true
+  },
+  {
+    "id": "feed-moon",
+    "title": "A Year of Moons",
+    "tag": "THE JEWISH CALENDAR",
+    "blurb": "Rosh Chodesh marks a new moon. See 2027's phases. NASA SVS, Ernie Wright.",
+    "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005600/a005691/phases_2027_fancy_720p30.mp4",
+    "art": "stars",
+    "kind": "vod",
+    "format": "mp4",
+    "quiet": false,
+    "permission": true
+  }
+]
